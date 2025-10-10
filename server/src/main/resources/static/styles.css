@@ -1,0 +1,7 @@
+body { font-family: Arial, Helvetica, sans-serif; margin: 20px; }
+#app { max-width: 700px; }
+#masked { font-family: monospace; font-size: 26px; margin-top: 12px; }
+.status { font-weight: bold; margin-top: 8px; }
+.letters { margin-top: 12px; }
+.letters button { margin: 3px; padding: 8px 10px; font-size: 14px; }
+.hint { margin-top: 12px; color: #666; }
