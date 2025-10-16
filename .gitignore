@@ -1,0 +1,9 @@
+client/target/hangman-client-0.0.1-SNAPSHOT.jar
+server/target/hangman-server-0.0.1-SNAPSHOT.jar
+target/
+*.class
+.idea/
+.vscode/
+*.iml
+*.log
+*.jar
