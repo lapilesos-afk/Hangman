@@ -3,7 +3,7 @@ package com.example.hangman.client;
 import com.fasterxml.jackson.databind.JsonNode;
 import com.fasterxml.jackson.databind.ObjectMapper;
 
-import javax.swing.*;
+import javax.swing.*; 
 import java.awt.*;
 import java.io.IOException;
 import java.net.URI;
